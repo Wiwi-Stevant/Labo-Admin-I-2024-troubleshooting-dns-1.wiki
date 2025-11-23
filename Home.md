@@ -28,7 +28,7 @@ On peut aussi essayer d'utiliser dig pour voir si on peut avoir des informations
 <img width="847" height="1051" alt="imaaaaaaaaaaaaage" src="https://github.com/user-attachments/assets/1f15ab8c-3367-4cf8-af2f-ab77028c68c6" />
 
 Du côté de la capture WireShark, quand on ping avec le nom de domaine (www.google.com) on voit que le client(192.168.0.12) contacte le resolveur(192.168.0.2) mais que le resolveur répond avec `Refused ... www.google.com`.
-<img width="1860" height="647" alt="img" src="https://github.com/user-attachments/assets/4e24eb35-f2ab-40ba-8530-4e065476e741" />
+<img width="1860" height="347" alt="img" src="https://github.com/user-attachments/assets/4e24eb35-f2ab-40ba-8530-4e065476e741" />
 
 Nous pouvons ensuit vérifier si le processus DNS est bien allumer grâce à la commande `ps -A`  
 Et comme on peut le voir, il y a bien **_named -g_** dans la liste donc le problème ne peutvenir que de la configuration de celui ci.
