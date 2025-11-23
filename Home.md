@@ -8,7 +8,7 @@
 * Accer à la simulation GNS3.
 * Lancer le service DHCP avec la commande `dhcpd -d`.
 * Lancer aussi le service DNS du resolveur et de SOA avec la commande `named -g` pour voir les logs.
-* Ensuite faite un ping vers un nom de domaine sur internet (EX : `ping www.google.com`)
+* Ensuite faite un ping vers un nom de domaine sur internet (Ex : `ping www.google.com`)
 
 ## 2. Collecte des symptômes
 
