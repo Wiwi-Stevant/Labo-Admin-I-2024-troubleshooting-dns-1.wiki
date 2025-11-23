@@ -41,5 +41,6 @@ options {
         127.0.0.1;  
     };  
 };
+```
 
 ## 4. Proposition de solution
