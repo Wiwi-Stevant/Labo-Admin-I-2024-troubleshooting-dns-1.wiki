@@ -11,14 +11,19 @@ Le directeur de l'entreprise Woodytoys se plaint de problèmes de connexion Inte
 * Ensuite faite un ping vers un nom de domaine sur internet (Ex : `ping www.google.com`)
 
 ## 2. Collecte des symptômes
-
 ### Liste des outils :
-* Wireshark -> pour voir le chemain des packets
-* ps -A -> pour voir les processus actifs 
-* ping -> pour voir si je peux communiquer avec différents destinataires 
 * ip a -> voir si tous les hotes ont une ip
-* nano -> pour modifier les fichiers 
+* Wireshark -> pour voir le chemain des packets
+* ping -> pour voir si je peux communiquer avec différents destinataires 
 * dig -> permet de récupérer des infos sur un nom de domain
+* ps -A -> pour voir les processus actifs 
+* nano -> pour modifier les fichiers 
+
+Pour commencer les recherches, nous allons commencer a vérifier si les clients ont bien un ip grace a la commande `ip a`. Ensuite nous allons tester la **connectivité réseau** en effectuant des pings :
+* `ping 8.8.8.8` -> ok
+* `ping www.google.com` -> pas ok
+
+
 
 ## 3. Identification et description du problème
 
