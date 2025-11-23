@@ -33,12 +33,13 @@ Du côté de la capture WireShark, quand on ping avec le nom de domaine (www.goo
 ## 3. Identification et description du problème
 Avec tout les indices obtenu précédemment on peut en conclure que le problème vient du service DNS. Il est belle et bien allumer mais les requêtes DNS se solde touse par des écheques.
 Nous allons donc regardé dans le fichier de configuration du resolveur (`named.conf`). Une fois dedans on voit que le `allow-recursion` est mauvais, il autorise ce qui vient du réseau `192.168.1.0` au lieux du réseau de l'entreprise qui est `192.168.0.0`.  
-```options {  
+```conf
+options {  
     directory "/var/cache/bind";  
     allow-recursion {  
         192.168.1.0/24;  
         127.0.0.1;  
     };  
-};```
+};
 
 ## 4. Proposition de solution
