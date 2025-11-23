@@ -42,5 +42,10 @@ options {
     };  
 };
 ```
+<img width="771" height="367" alt="iiiiiiiiiiiiiiiiiiiiii" src="https://github.com/user-attachments/assets/ca2066cd-a00e-4a59-9fd2-4d3e5b7c952b" />
 
 ## 4. Proposition de solution
+Pour résoudre le problème il suffit juste de remplacer la ligne qui pose problème plus haut en remplacement l'ancienne adresse IP qui était `192.168.1.0` par la bonne (`192.168.0.0`).  Une fois fait on peut redemarer le DNS et tester pour voir si tout refonctionne comme il faut.
+<img width="897" height="857" alt="eeeeeeeeeeeeeee" src="https://github.com/user-attachments/assets/4deda1c8-ec1b-4b2f-8c5f-d6390d2adcad" />
+
+C'est bon maintenant on est capable de ping www.google.com et on reçoit les bonnes informations de la part de Dig.
