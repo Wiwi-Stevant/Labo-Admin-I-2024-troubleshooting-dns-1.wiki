@@ -13,12 +13,12 @@
 ## 2. Collecte des symptômes
 
 ### Liste des outils :
-* Wireshark
-* ps -A
-* ping
-* ip a
-* nano
-* dig
+* Wireshark -> pour voir le chemain des packets
+* ps -A -> pour voir les processus actifs 
+* ping -> pour voir si je peux communiquer avec différents destinataires 
+* ip a -> voir si tous les hotes ont une ip
+* nano -> pour modifier les fichiers 
+* dig -> permet de récupérer des infos sur un nom de domain
 
 ## 3. Identification et description du problème
 
