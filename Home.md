@@ -19,11 +19,13 @@ Le directeur de l'entreprise Woodytoys se plaint de problèmes de connexion Inte
 * ps -A -> pour voir les processus actifs 
 * nano -> pour modifier les fichiers 
 
-Pour commencer les recherches, nous allons commencer a vérifier si les clients ont bien un ip grace a la commande `ip a`. Ensuite nous allons tester la **connectivité réseau** en effectuant des pings :
-* `ping 8.8.8.8` -> ok
-* `ping www.google.com` -> pas ok
+Pour commencer les recherches, nous allons commencer a vérifier si les clients ont bien un ip grace a la commande `ip a`. 
+Ensuite nous allons tester la **connectivité réseau** en lancant un capture **WireShark** et faire des pings :
+* `ping 8.8.8.8` -> le ping fonctionne
+* `ping www.google.com` -> le ping ne passe pas
 
-
+On peut aussi essayer d'utiliser dig pour voir si on peut avoir des informations supplémentaire `dig google.com`.
+<img width="847" height="1051" alt="imaaaaaaaaaaaaage" src="https://github.com/user-attachments/assets/1f15ab8c-3367-4cf8-af2f-ab77028c68c6" />
 
 ## 3. Identification et description du problème
 
