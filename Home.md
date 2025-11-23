@@ -3,7 +3,7 @@
 * Date : 23/11/25
 
 ## 1. Bug Report
-* le directeur de l'entreprise Woodytoys se plaint de problèmes de connexion Internet ou d'accès aux services de l'entreprise.
+Le directeur de l'entreprise Woodytoys se plaint de problèmes de connexion Internet ou d'accès aux services de l'entreprise.
 ### Pour repeoduir ce bug nous devons utiliser la simulation GNS3 de la situation 1.
 * Accer à la simulation GNS3.
 * Lancer le service DHCP avec la commande `dhcpd -d`.
