@@ -8,8 +8,7 @@
 * Accer à la simulation GNS3.
 * Lancer le service DHCP avec la commande `dhcpd -d`.
 * Lancer aussi le service DNS du resolveur et de SOA avec la commande `named -g` pour voir les logs.
-
-Voici le shéma de l'infrastructure de l'entreprise Woodytoys.
+*  Voici le shéma de l'infrastructure de l'entreprise Woodytoys.
 <img width="795" height="677" alt="image" src="https://github.com/user-attachments/assets/b60fb29c-dbce-4a80-95f4-3cb6f2637ac8" />
 
 ## 2. Collecte des symptômes
