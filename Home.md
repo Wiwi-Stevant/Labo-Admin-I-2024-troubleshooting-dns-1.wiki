@@ -30,6 +30,10 @@ On peut aussi essayer d'utiliser dig pour voir si on peut avoir des informations
 Du côté de la capture WireShark, quand on ping avec le nom de domaine (www.google.com) on voit que le client(192.168.0.12) contacte le resolveur(192.168.0.2) mais que le resolveur répond avec `Refused ... www.google.com`.
 <img width="1860" height="647" alt="img" src="https://github.com/user-attachments/assets/4e24eb35-f2ab-40ba-8530-4e065476e741" />
 
+Nous pouvons ensuit vérifier si le processus DNS est bien allumer grâce à la commande `ps -A`  
+Et comme on peut le voir, il y a bien **_named -g_** dans la liste donc le problème ne peutvenir que de la configuration de celui ci.
+<img width="847" height="432" alt="oooooooooooo" src="https://github.com/user-attachments/assets/3889869d-1362-4578-a5e3-de0b997aaf8b" />
+
 ## 3. Identification et description du problème
 Avec tout les indices obtenu précédemment on peut en conclure que le problème vient du service DNS. Il est belle et bien allumer mais les requêtes DNS se solde touse par des écheques.
 Nous allons donc regardé dans le fichier de configuration du resolveur (`named.conf`). Une fois dedans on voit que le `allow-recursion` est mauvais, il autorise ce qui vient du réseau `192.168.1.0` au lieux du réseau de l'entreprise qui est `192.168.0.0`.  
