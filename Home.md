@@ -37,15 +37,6 @@ Et comme on peut le voir, il y a bien **_named -g_** dans la liste donc le probl
 ## 3. Identification et description du problème
 Avec touts les indices obtenus précédemment, on peut en conclure que le problème vient du service DNS. Il est bel et bien allumé, mais les requêtes DNS se soldent tousse par des échecs.
 Nous allons donc regarder dans le fichier de configuration du resolveur (`named.conf`). Une fois, dedans, on voit que le `allow-recursion` est mauvais, il autorise ce qui vient du réseau `192.168.1.0` au lieu du réseau de l'entreprise qui est `192.168.0.0`.  
-```conf
-options {  
-    directory "/var/cache/bind";  
-    allow-recursion {  
-        192.168.1.0/24;  
-        127.0.0.1;  
-    };  
-};
-```
 <img width="771" height="367" alt="iiiiiiiiiiiiiiiiiiiiii" src="https://github.com/user-attachments/assets/ca2066cd-a00e-4a59-9fd2-4d3e5b7c952b" />
 
 ## 4. Proposition de solution
