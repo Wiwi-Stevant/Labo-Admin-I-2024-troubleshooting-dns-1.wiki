@@ -1,6 +1,7 @@
 # Labo Admin I 2024 troubleshooting dns situation 1
-  * Auteur(s) : STEVANT William (he202476)
+* Auteur(s) : STEVANT William (he202476)
 * Date : 23/11/25
+* Usage des IAGs : Reverso pour la correction de l'orthographe.
 
 ## 1. Bug Report
 Le directeur de l'entreprise Woodytoys se plaint de problèmes de connexion Internet ou d'accès aux services de l'entreprise.
