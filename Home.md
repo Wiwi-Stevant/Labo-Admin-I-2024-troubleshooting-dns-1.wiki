@@ -9,7 +9,7 @@ Le directeur de l'entreprise Woodytoys se plaint de problèmes de connexion Inte
 * Accéder à la simulation GNS3.
 * Lancer le service DHCP avec la commande `dhcpd -d`.
 * Lancer aussi le service DNS du resolveur et de SOA avec la commande `named -g` pour voir les logs.
-* Ensuite faite un ping vers un nom de domaine sur internet (Ex : `ping www.google.com`)
+* Ensuite faites un ping vers un nom de domaine sur internet (Ex : `ping www.google.com`)
 
 ## 2. Collecte des symptômes
 ### Liste des outils :
@@ -20,18 +20,18 @@ Le directeur de l'entreprise Woodytoys se plaint de problèmes de connexion Inte
 * ps -A -> pour voir les processus actifs 
 * nano -> pour modifier les fichiers 
 
-Pour commencer les recherches, nous allons commencer à vérifier si les clients ont bien un ip grâce a la commande `ip a`. 
-Ensuite, nous allons tester la **connectivité réseau** en lançant un capture **WireShark** et faire des pings :
+Pour commencer les recherches, nous allons commencer à vérifier si les clients ont bien une ip grâce à la commande `ip a`. 
+Ensuite, nous allons tester la **connectivité réseau** en lançant une capture **WireShark** et faire des pings :
 * `ping 8.8.8.8` -> le ping fonctionne
 * `ping www.google.com` -> le ping ne passe pas
 
-On peut aussi essayer d'utiliser dig pour voir si on peut avoir des informations supplémentaire `dig google.com`.
+On peut aussi essayer d'utiliser dig pour voir si on peut avoir des informations supplémentaires `dig google.com`.
 <img width="847" height="1051" alt="imaaaaaaaaaaaaage" src="https://github.com/user-attachments/assets/1f15ab8c-3367-4cf8-af2f-ab77028c68c6" />
 
 Du côté de la capture WireShark, quand on ping avec le nom de domaine (www.google.com) on voit que le client (192.168.0.12) contacte le resolveur(192.168.0.2) mais que le resolveur répond avec `Refused ... www.google.com`.
 <img width="1860" height="347" alt="img" src="https://github.com/user-attachments/assets/4e24eb35-f2ab-40ba-8530-4e065476e741" />
 
-Nous pouvons ensuit vérifier si le processus DNS est bien allumer grâce à la commande `ps -A`  
+Nous pouvons ensuite vérifier si le processus DNS est bien allumé grâce à la commande `ps -A`  
 Et comme on peut le voir, il y a bien **_named -g_** dans la liste donc le problème ne peut venir que de la configuration de celui-ci.
 <img width="847" height="432" alt="oooooooooooo" src="https://github.com/user-attachments/assets/3889869d-1362-4578-a5e3-de0b997aaf8b" />
 
